@@ -1,0 +1,9 @@
+{
+  "name": "1602.2569 Rev 3-Agentic AI-HMS ",
+  "description": "A modern dashboard to view and analyze data from your Firebase project, featuring AI-powered insights using Gemini.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
